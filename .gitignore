@@ -1,0 +1,28 @@
+# Competition data and anything derived from it (videos, frames, cached features, predictions, labels)
+data/
+data-slayer-4/
+*.zip
+*.MOV
+*.mov
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.bin
+*.npy
+*.npz
+*.csv
+*.parquet
+
+# Large trained weights: published as GitHub Release assets instead (see README)
+*.pt
+*.pth
+*.onnx
+*.safetensors
+weights/
+
+# Python / Jupyter noise
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
