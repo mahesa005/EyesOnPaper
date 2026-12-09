@@ -1,4 +1,4 @@
-# Exam Cheating Detection — Data Slayer 4.0 (team nokiest)
+# EyesOnPaper — Exam Cheating Detection (Data Slayer 4.0, team nokiest)
 
 Binary classification of 1-second exam-room clips (30 JPEG frames, 640×360) as **normal (0)** or **cheat (1)**.
 Training data: 416 videos (26 subjects × 8 behaviors × front/side camera). Metric: **F1-macro**.
